@@ -1,0 +1,71 @@
+*{
+    margin:0;
+}
+.body {
+width: 100%;
+background-color: rgb(71, 73, 75);
+align-items: center;
+display: flex;
+justify-content: center;
+margin: auto;
+}
+.input {
+    background-color: rgba(0,0,0,0);
+    border-radius: 32px;
+    color: white;
+    height: 50px;
+    width: 400px;
+    border: 0;
+    padding-left: 20px;
+    
+
+}
+.input::placeholder {
+    color: white; /* Replace with your desired color */
+    font-size: 15px;
+  }
+  .input::after {
+    background-color: green;
+    border: 0;
+  }
+  .input:focus {
+    outline: none;
+    
+  }
+  .logo {
+    margin: auto;
+    display: flex;
+    justify-content: center;
+  }
+  .form {
+    border: 1px solid #ccc;
+    background-color: rgba(0,0,0,0.5);
+    /* padding: 10px; */
+    border-radius: 32px;
+  }
+  .submitButton {
+    background-color: rgba(0,0,0,0);
+    color: white;
+    margin-top: 15px;
+    margin-right: 15px;
+    border-radius: 50%;
+    border: none;
+    /* padding: 13px; */
+  }
+  .input-message {
+    background-color: white;
+    padding:10px 20px ;
+    margin-left:50px;
+    border-radius: 16px;
+  }
+  .bot-message {
+    background-color: white;
+    padding:10px 20px ;
+    margin-right:50px;
+    margin-top: 20px;
+    border-radius: 16px;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+  
